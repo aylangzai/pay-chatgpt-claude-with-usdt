@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Pay ChatGPT Plus, Claude Pro, Cursor &amp; Apple Pay with USDT / USDC (2027)</title>
+<meta name="description" content="Interactive 2027 calculator and 5-minute guide to paying for ChatGPT Plus, Claude Pro, Cursor, and Apple Pay / Google Pay with USDT or USDC via Karta Card in Telegram ($0/mo, 5 USDT card).">
+<style>
+:root{--bg:#0b1221;--panel:#131f37;--line:#263854;--green:#10b981;--txt:#f8fafc;--muted:#94a3b8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55}
+.wrap{max-width:1020px;margin:0 auto;padding:28px 18px 64px}
+.langs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.lbtn{background:var(--panel);color:var(--txt);border:1px solid var(--line);padding:6px 13px;border-radius:99px;cursor:pointer;font-weight:700;font-size:13px}
+.lbtn.active{background:var(--green);color:#052e16;border-color:var(--green)}
+h1{font-size:30px;line-height:1.22;margin:6px 0 10px}
+.lead{color:var(--muted);max-width:820px;font-size:16px;margin:0 0 20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}}
+.cta{display:inline-block;background:var(--green);color:#052e16;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15.5px}
+.sec{display:inline-block;background:transparent;color:#e2e8f0;border:1px solid var(--line);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:10px;font-size:14.5px}
+select,input[type=range]{width:100%;margin-top:6px}
+select{padding:10px;border-radius:8px;background:#0b1221;color:#fff;border:1px solid var(--line);font-size:14.5px}
+.res{background:#09101f;border:1px solid #10b981;border-radius:14px;padding:18px}
+table{width:100%;border-collapse:collapse;font-size:14.2px;margin-top:10px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:#94a3b8;font-size:12.5px;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langs">
+    <button class="lbtn active" onclick="setLang('en',this)">🇺🇸 English</button>
+    <button class="lbtn" onclick="setLang('es',this)">🇪🇸 Español (LATAM / ES)</button>
+    <button class="lbtn" onclick="setLang('pt',this)">🇧🇷 Português (BR / PT)</button>
+  </div>
+
+  <div id="hero-copy">
+    <div style="color:#6ee7b7;font-weight:700;font-size:13px;letter-spacing:.04em">2027 VERIFIED SETUP · ALL-IN-ONE PAYMENT APP IN TELEGRAM · $0/MONTH</div>
+    <h1 id="t-h1">How to Pay for ChatGPT Plus, Claude Pro, Cursor &amp; Apple Pay with USDT or USDC (2027)</h1>
+    <p class="lead" id="t-lead">OpenAI, Anthropic, and Cursor do not accept raw on-chain wallet transfers. Use Karta Card in your Telegram ($0 sign-up, $0/month, one-time 5 USDT virtual card, self-custody wallet where your assets stay in your control) to make USDT &amp; USDC spendable across over 150 million merchants worldwide.</p>
+  </div>
+
+  <div class="box">
+    <div class="grid">
+      <div>
+        <label style="font-weight:700;font-size:14px">1. Monthly AI / SaaS &amp; Apple Pay Spend: <strong id="sp-out" style="color:#6ee7b7">$60 / mo</strong></label>
+        <input id="sp" type="range" min="20" max="2000" step="20" value="60" oninput="calc()">
+        <p style="font-size:12.8px;color:var(--muted);margin:4px 0 14px">e.g. $20 ChatGPT Plus + $20 Claude Pro + $20 Cursor Pro = $60/mo.</p>
+
+        <label style="font-weight:700;font-size:14px">2. Top-Up Network (0% Karta Top-Up Fee)</label>
+        <select id="ch" onchange="calc()">
+          <option value="0.02">Solana / Base / Arbitrum / Optimism / Polygon (~$0.02 Network Gas)</option>
+          <option value="1.20">Tron TRC-20 USDT (~$1.20 Network Gas)</option>
+          <option value="2.50">Ethereum Mainnet (~$2.50 Network Gas)</option>
+        </select>
+      </div>
+      <div class="res">
+        <div style="font-size:12px;color:#6ee7b7;font-weight:800">12-MONTH TOTAL CARD + TOP-UP + PAYMENT FEES</div>
+        <div id="r-main" style="font-size:24px;font-weight:800;margin:6px 0">Karta Card: $16.04 / yr</div>
+        <div id="r-sub" style="font-size:13.8px;color:#cbd5e1;margin-bottom:14px">Includes one-time 5 USDT card + $0/mo fee + 1.5% payment fee. Saves $142/yr vs. $12/mo subscription cards!</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="cta" id="t-cta" href="https://testedbrief.com/go/karta/" target="_blank" rel="noopener">Open Karta Card in Telegram ($0 Sign-Up) →</a>
+          <a class="sec" id="t-guide" href="https://testedbrief.com/tools/pay-chatgpt-claude-cursor-with-usdt/" target="_blank" rel="noopener">Full Step-by-Step Guide →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2 style="margin-top:0;font-size:20px">Verified 2027 Fee &amp; Network Reference</h2>
+    <table>
+      <thead><tr><th>Item</th><th>Karta Card Official Terms</th><th>Compliance &amp; Wallet Notes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Sign-Up &amp; Monthly Fee</strong></td><td><strong>$0 Sign-Up · $0/Month</strong></td><td>18+ only · Easy KYC verification in up to 5 minutes inside Telegram</td></tr>
+        <tr><td><strong>Virtual Karta Card</strong></td><td><strong>5 USDT one-time</strong></td><td>Works with Apple Pay &amp; Google Pay · Accepted by 150M+ merchants worldwide</td></tr>
+        <tr><td><strong>8 Supported Networks</strong></td><td><strong>0% Karta top-up fee</strong></td><td>USDT &amp; USDC on Solana, Base, Arbitrum, Optimism, Polygon, BNB, ETH &amp; TRC-20 (network gas applies)</td></tr>
+        <tr><td><strong>Card Payment Fee</strong></td><td><strong>1.5% per card payment</strong></td><td>Self-custody wallet where your assets stay in your control · Subject to applicable limits</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<script>
+var COPY={
+  en:{
+    h1:'How to Pay for ChatGPT Plus, Claude Pro, Cursor & Apple Pay with USDT or USDC (2027)',
+    lead:'OpenAI, Anthropic, and Cursor do not accept raw on-chain wallet transfers. Use Karta Card in your Telegram ($0 sign-up, $0/month, one-time 5 USDT virtual card, self-custody wallet where your assets stay in your control) to make USDT & USDC spendable across over 150 million merchants worldwide.',
+    cta:'Open Karta Card in Telegram ($0 Sign-Up) →',
+    guide:'https://testedbrief.com/tools/pay-chatgpt-claude-cursor-with-usdt/'
+  },
+  es:{
+    h1:'Cómo Pagar ChatGPT Plus, Claude, Cursor y Apple Pay con USDT o USDC en 2027 (Sin P2P)',
+    lead:'Haz que tus USDT y USDC sean utilizables como efectivo en minutos con Karta Card en tu Telegram: registro gratis ($0/mes), KYC sencillo en hasta 5 minutos (+18), emisión única de 5 USDT, 0% comisión de recarga en Karta en 8 redes y 1.5% por pago en más de 150 millones de comercios.',
+    cta:'Abrir Karta Card en Telegram ($0 Registro) →',
+    guide:'https://testedbrief.com/es/pagar-chatgpt-apple-pay-con-usdt/'
+  },
+  pt:{
+    h1:'Como Pagar ChatGPT Plus, Claude, Cursor e Usar USDT no Apple Pay e Google Pay (2027)',
+    lead:'Torne seus USDT e USDC utilizáveis como dinheiro em minutos com o Karta Card no seu Telegram: cadastro grátis (US$ 0/mês), KYC simples em até 5 minutos (+18), emissão única de 5 USDT, 0% taxa de recarga na Karta em 8 redes e 1,5% por pagamento em mais de 150 milhões de estabelecimentos.',
+    cta:'Abrir Karta Card no Telegram (US$ 0/Mês) →',
+    guide:'https://testedbrief.com/pt/como-pagar-chatgpt-apple-pay-com-usdt/'
+  }
+};
+function setLang(k,btn){
+  document.querySelectorAll('.lbtn').forEach(function(b){b.classList.remove('active');});
+  btn.classList.add('active');
+  var c=COPY[k]||COPY.en;
+  document.getElementById('t-h1').textContent=c.h1;
+  document.getElementById('t-lead').textContent=c.lead;
+  document.getElementById('t-cta').textContent=c.cta;
+  document.getElementById('t-guide').href=c.guide;
+}
+function calc(){
+  var sp=parseFloat(document.getElementById('sp').value)||60;
+  var gas=parseFloat(document.getElementById('ch').value)||0.02;
+  document.getElementById('sp-out').textContent='$'+sp+' / mo';
+  var yrVol=sp*12;
+  var karta=5+(gas*12)+(yrVol*0.015);
+  var sub12=(12*12)+(yrVol*0.02);
+  var save=Math.max(0,sub12-karta);
+  document.getElementById('r-main').textContent='Karta Card 1-Yr Fees: $'+karta.toFixed(2);
+  document.getElementById('r-sub').textContent='Across $'+yrVol.toLocaleString('en-US')+'/yr spend (incl. 5 USDT card + $0/mo + 1.5% fee). Saves $'+save.toFixed(0)+'/yr vs. $12/mo cards!';
+}
+calc();
+</script>
+</body>
+</html>
